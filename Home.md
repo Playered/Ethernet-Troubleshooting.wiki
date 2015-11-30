@@ -10,17 +10,17 @@ Windows PC
 -After the Homeplug connection was established, the problem "Unidentified Network, No network access" appeared  
 -Run cmd.exe as **administrator**   
 -Commands ran:   
-    -netsh int ip reset c:\resetlog.txt  
-    -netsh winsock reset catalog  
-    -ipconfig /release   
-    -ipconfig /renew  
+    netsh int ip reset c:\resetlog.txt  
+    netsh winsock reset catalog  
+    ipconfig /release   
+    ipconfig /renew  
 
 -Uninstalled Bonjour  
 
 -Changed IPV4 to Manual  
-    -IP Address: 192.168.0.103  
-    -Subnet Mask: 255.255.255.0  
-    -DNS: 8.8.8.8  
+    IP Address: 192.168.0.103  
+    Subnet Mask: 255.255.255.0  
+    DNS: 8.8.8.8  
 
 -Disable and re-enabled LAN adapter multiple times in between  
   
