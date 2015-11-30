@@ -14,11 +14,14 @@ Windows PC
     -netsh winsock reset catalog  
     -ipconfig /release   
     -ipconfig /renew  
+
 -Uninstalled Bonjour  
+
 -Changed IPV4 to Manual  
- -IP Address: 192.168.0.103  
- -Subnet Mask: 255.255.255.0  
- -DNS: 8.8.8.8  
+    -IP Address: 192.168.0.103  
+    -Subnet Mask: 255.255.255.0  
+    -DNS: 8.8.8.8  
+
 -Disable and re-enabled LAN adapter multiple times in between  
   
 No success till this point  
